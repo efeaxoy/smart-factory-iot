@@ -1,1 +1,30 @@
+# Operating System
+.DS_Store
+Thumbs.db
 
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# ESP32 / PlatformIO
+.pio/
+build/
+
+# Logs
+*.log
+
+# Security
+*.key
+*.pem
+swarm.key
+secrets/
